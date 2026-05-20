@@ -1,0 +1,6 @@
+Time,Pair,Direction,Deal Price,Filled Volume,Total,Fee,Fee Coin
+2022-03-10 10:00:00,btcusdt,buy,39000,1.0,39000,39.0,USDT
+2022-05-15 14:30:00,ethusdt,buy,3000,5.0,15000,15.0,USDT
+2023-01-20 09:15:00,btcusdt,sell,21500,0.5,10750,10.75,USDT
+2024-03-25 16:45:00,ethusdt,sell,3600,3.0,10800,10.8,USDT
+2024-06-05 11:00:00,btcusdt,sell,71000,0.5,35500,35.5,USDT

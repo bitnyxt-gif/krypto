@@ -1,0 +1,11 @@
+[
+  { "date": "2021-01-01", "usdPkrRate": 159.8, "source": "Sample SBP Data" },
+  { "date": "2021-06-25", "usdPkrRate": 157.5, "source": "Sample SBP Data" },
+  { "date": "2022-01-03", "usdPkrRate": 176.5, "source": "Sample SBP Data" },
+  { "date": "2022-06-30", "usdPkrRate": 204.8, "source": "Sample SBP Data" },
+  { "date": "2023-01-02", "usdPkrRate": 226.4, "source": "Sample SBP Data" },
+  { "date": "2023-06-28", "usdPkrRate": 286.0, "source": "Sample SBP Data" },
+  { "date": "2024-01-02", "usdPkrRate": 281.8, "source": "Sample SBP Data" },
+  { "date": "2024-06-28", "usdPkrRate": 278.3, "source": "Sample SBP Data" },
+  { "date": "2024-10-01", "usdPkrRate": 277.5, "source": "Sample SBP Data" }
+]
